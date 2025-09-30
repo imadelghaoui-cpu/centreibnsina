@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centre Ibn Sina - Thérapies Holistiques & Médecine Traditionnelle</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3A6351',
+                        secondary: '#D4A76A',
+                        accent: '#8C6D46',
+                        light: '#F8F4E9',
+                        dark: '#2C3E33'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #F8F4E9;
+            color: #2C3E33;
+        }
+        
+        h1, h2, h3, h4, h5 {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        
+        .hero-pattern {
+            background-image: url("http://static.photos/nature/1200x630/42");
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .treatment-card {
+            transition: transform 0.3s ease;
+        }
+        
+        .treatment-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .arabic-font {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <!-- Navigation -->
+    <nav class="bg-primary text-light py-4 px-6 fixed w-full z-50 shadow-md">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold arabic-font">ابن سينا</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#accueil" class="hover:text-secondary transition">Accueil</a>
+                <a href="#apropos" class="hover:text-secondary transition">À Propos</a>
+                <a href="#therapies" class="hover:text-secondary transition">Thérapies</a>
+                <a href="#consultations" class="hover:text-secondary transition">Consultations</a>
+                <a href="#technologies" class="hover:text-secondary transition">Technologies</a>
+                <a href="#contact" class="hover:text-secondary transition">Contact</a>
+            </div>
+            <div class="md:hidden">
+                <button id="menu-toggle">
+                    <i data-feather="menu"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden fixed inset-0 bg-primary z-40 flex flex-col items-center justify-center space-y-8 text-light text-xl">
+        <a href="#accueil" class="hover:text-secondary transition">Accueil</a>
+        <a href="#apropos" class="hover:text-secondary transition">À Propos</a>
+        <a href="#therapies" class="hover:text-secondary transition">Thérapies</a>
+        <a href="#consultations" class="hover:text-secondary transition">Consultations</a>
+        <a href="#technologies" class="hover:text-secondary transition">Technologies</a>
+        <a href="#contact" class="hover:text-secondary transition">Contact</a>
+        <button id="close-menu" class="absolute top-6 right-6">
+            <i data-feather="x"></i>
+        </button>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero-pattern pt-24 pb-20 px-6 text-center text-light">
+        <div class="bg-dark bg-opacity-70 py-20">
+            <div class="container mx-auto" data-aos="fade-up">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4">Centre Ibn Sina</h1>
+                <p class="text-xl md:text-2xl mb-8">Médecine Traditionnelle & Thérapies Holistiques Avancées</p>
+                <p class="max-w-2xl mx-auto text-lg mb-10">Alliant la sagesse ancestrale d'Ibn Sina aux technologies de pointe pour une approche complète du bien-être corps, âme et esprit.</p>
+                <a href="#contact" class="bg-secondary text-dark px-8 py-3 rounded-full font-semibold hover:bg-opacity-90 transition">Prendre Rendez-vous</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="apropos" class="py-20 px-6 bg-light">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 text-primary" data-aos="fade-up">Notre Philosophie</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <h3 class="text-2xl font-semibold mb-4 text-accent">L'Héritage d'Ibn Sina</h3>
+                    <p class="mb-6">Notre centre s'inspire de la médecine traditionnelle du savant Ibn Sina, combinant les connaissances ancestrales des plantes médicinales avec une approche holistique moderne de la santé.</p>
+                    <p>Nous croyons en l'équilibre fondamental entre le corps, l'âme et l'esprit, et nous employons des méthodes à la fois traditionnelles et innovantes pour restaurer cet équilibre essentiel.</p>
+                </div>
+                <div data-aos="fade-left">
+                    <img src="http://static.photos/medical/640x360/23" alt="Plantes médicinales" class="rounded-lg shadow-lg">
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center mt-16">
+                <div data-aos="fade-right">
+                    <img src="http://static.photos/wellness/640x360/15" alt="Fondateurs Ibn Sina" class="rounded-lg shadow-lg">
+                </div>
+                <div data-aos="fade-left">
+                    <h3 class="text-2xl font-semibold mb-4 text-accent">Nos Fondateurs</h3>
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold">Mustapha</h4>
+                        <p>Arabophone, spécialiste en science islamique dans le domaine de la santé holistique traditionnelle</p>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-semibold">Imad</h4>
+                        <p>Francophone, spécialiste en thérapie énergétique et quantique</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Therapies Section -->
+    <section id="therapies" class="py-20 px-6 bg-primary text-light">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16" data-aos="fade-up">Nos Thérapies</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="treatment-card bg-dark bg-opacity-50 p-6 rounded-lg shadow-lg" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-center mb-4">
+                        <i data-feather="star" class="w-12 h-12 mx-auto text-secondary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-secondary">Bilan Holistique</h3>
+                    <p class="mb-4">Analyse par science astronomique et numérologie islamique pour identifier les déséquilibres du corps, de l'esprit et de l'âme.</p>
+                    <p class="font-semibold">600 DH (30 min)</p>
+                </div>
+                
+                <div class="treatment-card bg-dark bg-opacity-50 p-6 rounded-lg shadow-lg" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-center mb-4">
+                        <i data-feather="camera" class="w-12 h-12 mx-auto text-secondary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-secondary">Caméra BioWell</h3>
+                    <p class="mb-4">Analyse du champ énergétique humain par imagerie GDV pour une évaluation complète de votre état énergétique.</p>
+                    <p class="font-semibold">600 DH (en présentiel)</p>
+                </div>
+                
+                <div class="treatment-card bg-dark bg-opacity-50 p-6 rounded-lg shadow-lg" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-center mb-4">
+                        <i data-feather="activity" class="w-12 h-12 mx-auto text-secondary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-secondary">Phytothérapie</h3>
+                    <p class="mb-4">Traitements personnalisés selon les principes d'Ibn Sina utilisant les plantes médicinales pour rétablir l'équilibre naturel.</p>
+                    <p class="font-semibold">Sur devis</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consultations Section -->
+    <section id="consultations" class="py-20 px-6 bg-light">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 text-primary" data-aos="fade-up">Consultations de Traitement</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="treatment-card bg-white p-6 rounded-lg shadow-lg border border-accent" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-xl font-semibold mb-3 text-primary">Incisiothérapie</h3>
+                    <p class="mb-4">Technique de soin par incision énergétique pour libérer les blocages et restaurer la circulation de l'énergie vitale.</p>
+                    <p class="font-semibold text-accent">900 DH (45 min)</p>
+                </div>
+                
+                <div class="treatment-card bg-white p-6 rounded-lg shadow-lg border border-accent" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-xl font-semibold mb-3 text-primary">Magnétisme</h3>
+                    <p class="mb-4">Utilisation de l'énergie magnétique naturelle pour rééquilibrer les champs énergétiques et favoriser l'auto-guérison.</p>
+                    <p class="font-semibold text-accent">600 DH (30 min)</p>
+                </div>
+                
+                <div class="treatment-card bg-white p-6 rounded-lg shadow-lg border border-accent" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="text-xl font-semibold mb-3 text-primary">Massage Énergétique</h3>
+                    <p class="mb-4">Stimulation des points énergétiques par massage pour libérer les tensions et restaurer l'équilibre énergétique.</p>
+                    <p class="font-semibold text-accent">600 DH (30 min)</p>
+                </div>
+                
+                <div class="treatment-card bg-white p-6 rounded-lg shadow-lg border border-accent" data-aos="fade-up" data-aos-delay="400">
+                    <h3 class="text-xl font-semibold mb-3 text-primary">Roqya Rabania</h3>
+                    <p class="mb-4">Soin spirituel avec permission divine pour le traitement des influences négatives et le renforcement de la protection énergétique.</p>
+                    <p class="font-semibold text-accent">1200 DH (1h première séance)<br>900 DH (45 min séance suivante)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies Section -->
+    <section id="technologies" class="py-20 px-6 bg-primary text-light">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16" data-aos="fade-up">Technologies Avancées</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="treatment-card bg-dark bg-opacity-50 p-6 rounded-lg shadow-lg" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-center mb-4">
+                        <i data-feather="zap" class="w-12 h-12 mx-auto text-secondary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-secondary">Électrothérapie Lakhosky</h3>
+                    <p class="mb-4">Oscillateur multi-ondes pour rééquilibrer les fréquences cellulaires et restaurer l'harmonie naturelle du corps.</p>
+                    <p class="font-semibold">400 DH (30 min)</p>
+                </div>
+                
+                <div class="treatment-card bg-dark bg-opacity-50 p-6 rounded-lg shadow-lg" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-center mb-4">
+                        <i data-feather="compass" class="w-12 h-12 mx-auto text-secondary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-secondary">Magnétothérapie</h3>
+                    <p class="mb-4">Thérapie par champs magnétiques pulsés pour stimuler les processus naturels de guérison et réduire l'inflammation.</p>
+                    <p class="font-semibold">300 DH (30 min)</p>
+                </div>
+                
+                <div class="treatment-card bg-dark bg-opacity-50 p-6 rounded-lg shadow-lg" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-center mb-4">
+                        <i data-feather="sun" class="w-12 h-12 mx-auto text-secondary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-secondary">Miltathérapie</h3>
+                    <p class="mb-4">Luminothérapie combinant lasers, infrarouges et diodes de couleur pour une régénération cellulaire profonde.</p>
+                    <p class="font-semibold">500 DH (30 min)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-6 bg-light">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 text-primary" data-aos="fade-up">Contactez-Nous</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div data-aos="fade-right">
+                    <h3 class="text-2xl font-semibold mb-6 text-accent">Informations de Contact</h3>
+                    
+                    <div class="mb-6">
+                        <h4 class="text-lg font-semibold mb-2">Adresse</h4>
+                        <p>Centre Ibn Sina<br>Martil, Maroc</p>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <h4 class="text-lg font-semibold mb-2">Société Gérante</h4>
+                        <p>Tulipe Consulting<br>Avenue des FAR, Résidence Soundouss 3<br>Tetouan, 93000<br>ICE: 002782993000045</p>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <h4 class="text-lg font-semibold mb-2">Téléphone</h4>
+                        <p>+212 666 668 108</p>
+                    </div>
+                    
+                    <div class="flex space-x-4 mt-8">
+                        <a href="https://wa.me/212666668108" class="bg-green-600 text-white p-3 rounded-full hover:bg-green-700 transition">
+                            <i data-feather="message-circle"></i>
+                        </a>
+                        <a href="tel:+212666668108" class="bg-primary text-light p-3 rounded-full hover:bg-opacity-90 transition">
+                            <i data-feather="phone"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div data-aos="fade-left">
+                    <h3 class="text-2xl font-semibold mb-6 text-accent">Prendre Rendez-vous</h3>
+                    <form class="space-y-4">
+                        <div>
+                            <label for="name" class="block mb-2 font-medium">Nom complet</label>
+                            <input type="text" id="name" class="w-full p-3 border border-accent rounded-lg focus:outline-none focus:ring-2 focus:ring-primary">
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block mb-2 font-medium">Email</label>
+                            <input type="email" id="email" class="w-full p-3 border border-accent rounded-lg focus:outline-none focus:ring-2 focus:ring-primary">
+                        </div>
+                        
+                        <div>
+                            <label for="phone" class="block mb-2 font-medium">Téléphone</label>
+                            <input type="tel" id="phone" class="w-full p-3 border border-accent rounded-lg focus:outline-none focus:ring-2 focus:ring-primary">
+                        </div>
+                        
+                        <div>
+                            <label for="service" class="block mb-2 font-medium">Service souhaité</label>
+                            <select id="service" class="w-full p-3 border border-accent rounded-lg focus:outline-none focus:ring-2 focus:ring-primary">
+                                <option value="">Sélectionnez un service</option>
+                                <option value="bilan">Bilan Holistique</option>
+                                <option value="biowell">Caméra BioWell</option>
+                                <option value="incisiothérapie">Incisiothérapie</option>
+                                <option value="magnetisme">Magnétisme</option>
+                                <option value="massage">Massage Énergétique</option>
+                                <option value="roqya">Roqya Rabania</option>
+                                <option value="electro">Électrothérapie</option>
+                                <option value="magneto">Magnétothérapie</option>
+                                <option value="milta">Miltathérapie</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block mb-2 font-medium">Message</label>
+                            <textarea id="message" rows="4" class="w-full p-3 border border-accent rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="bg-primary text-light px-6 py-3 rounded-lg font-semibold hover:bg-opacity-90 transition">Envoyer la Demande</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-12 px-6">
+        <div class="container mx-auto">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-semibold mb-4 text-secondary">Centre Ibn Sina</h3>
+                    <p>Médecine traditionnelle et thérapies holistiques avancées pour l'équilibre corps, âme et esprit.</p>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-semibold mb-4 text-secondary">Liens Rapides</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#accueil" class="hover:text-secondary transition">Accueil</a></li>
+                        <li><a href="#apropos" class="hover:text-secondary transition">À Propos</a></li>
+                        <li><a href="#therapies" class="hover:text-secondary transition">Thérapies</a></li>
+                        <li><a href="#consultations" class="hover:text-secondary transition">Consultations</a></li>
+                        <li><a href="#technologies" class="hover:text-secondary transition">Technologies</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-semibold mb-4 text-secondary">Contact</h3>
+                    <p>Martil, Maroc</p>
+                    <p class="my-2">+212 666 668 108</p>
+                    <p>www.ibn-sina.com</p>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p>&copy; 2023 Centre Ibn Sina. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize animations
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+        
+        // Initialize feather icons
+        feather.replace();
+        
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.remove('hidden');
+        });
+        
+        document.getElementById('close-menu').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.add('hidden');
+        });
+        
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    document.getElementById('mobile-menu').classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
